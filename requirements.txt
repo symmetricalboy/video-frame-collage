@@ -1,0 +1,4 @@
+Pillow>=10.0.0
+yt-dlp>=2023.7.6
+numpy>=1.21.0
+# pyinstaller>=5.0.0  # Only needed for building .exe
